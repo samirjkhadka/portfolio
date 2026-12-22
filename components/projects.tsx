@@ -6,11 +6,11 @@ import { projectsData } from "@/lib/data";
 import Project from "./project";
 
 const Projects = () => {
-  const { ref } = useSectionInView("Projects", 0.5);
+  const { ref } = useSectionInView("Work", 0.5);
 
   return (
     <section id="projects" ref={ref} className="scroll-mt-28 mb-28">
-      <SectionHeading>My Projects</SectionHeading>
+      <SectionHeading>Selected Work</SectionHeading>
       <div className="">
         {projectsData.map((project, index) => (
           <React.Fragment key={index}>

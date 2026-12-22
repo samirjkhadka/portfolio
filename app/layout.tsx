@@ -20,8 +20,9 @@ const geistMono = Nunito_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Samir J Khadka",
-  description: "Samir's Portfolio",
+  title: "Samir J Khadka | ICT Project Manager & Product Owner (Fintech)",
+  description:
+    "ICT project manager and product owner with 5+ years delivering regulated fintech in Nepal: mobile wallets, QR payments and agent banking. Open to remote roles and relocation.",
 };
 
 export default function RootLayout({

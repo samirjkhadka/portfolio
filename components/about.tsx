@@ -16,38 +16,40 @@ const About = () => {
     >
       <SectionHeading> About Me </SectionHeading>
 
-      <p className=" mb-3 text-justify">
-        I&apos;m a product leader with over 5 years of experience building and
-        scaling regulated digital payment platforms in Nepal. As{" "}
-        <strong>Principal Project Manager</strong> at WEPAY, I defined the
-        company vision and led cross-functional teams to deliver secure,
-        user-centric products — from mobile wallets and QR payments to merchant
-        onboarding and utility bill payments. I owned the full product
-        lifecycle:{" "}
-        <strong>
-          writing user stories, prioritizing backlogs, running Agile ceremonies,
-          and ensuring NRB compliance{" "}
-        </strong>{" "}
-        without compromising speed or UX. Previously at Digi Hub, I managed a
-        30+ person team to launch PSP platforms that grew the{" "}
-        <strong>customer base by 40% and revenue by 25%</strong>. I translated
-        complex business needs into clear requirements, conducted user research,
-        and drove iterative improvements based on real feedback. With an{" "}
-        <strong>
-          M.Sc. in Business Information Systems (University of Bedfordshire, UK)
-        </strong>{" "}
-        and hands-on experience across Node.js, PostgreSQL, REST APIs, and
-        modern frontend frameworks, I bridge the gap between strategy and
-        execution. Today, I&apos;m channeling that expertise into travel tech.
-        Through <strong>Nepali Homestays</strong>, I&apos;m creating the most
-        trusted platform for authentic local stays — because Nepal deserves a
-        homegrown alternative that truly understands our culture and
-        communities. I believe great products don&apos;t just solve problems,
-        they create access, build trust, and change lives.
+      <p className="mb-3">
+        I help teams ship payment products that people trust with their money.
+        For over five years I&apos;ve delivered regulated fintech in Nepal as a{" "}
+        <strong>project manager and product owner</strong>: mobile wallets, QR
+        payments, merchant onboarding, and agent banking that brings basic
+        banking to towns without a bank branch.
       </p>
-      <p className="text-center">
-        When I&apos;m not coding, I enjoy playing video games, watching movies,
-        and listening to music.
+      <p className="mb-3">
+        As <strong>Principal Project Manager at WEPAY</strong>, I set product
+        direction and owned the lifecycle end to end:{" "}
+        <strong>
+          user stories, backlog prioritisation, Scrum ceremonies and Nepal
+          Rastra Bank compliance
+        </strong>
+        , without slowing delivery. At <strong>Digi Hub</strong> I led a 30+
+        person cross-functional team whose PSP platforms grew the{" "}
+        <strong>customer base by 40% and revenue by 25%</strong>.
+      </p>
+      <p className="mb-3">
+        I hold an{" "}
+        <strong>
+          M.Sc. in Business Information Systems (University of Bedfordshire,
+          UK)
+        </strong>{" "}
+        and I&apos;m technically fluent. I can read and write code, which
+        helps me work closely with engineers on estimates, risks and
+        architecture. Today I&apos;m founder and product owner of{" "}
+        <strong>Nepali Homestays</strong>, a booking marketplace for authentic
+        local stays.
+      </p>
+      <p className="mb-3">
+        <strong>Open to:</strong> ICT / Technical Project Manager and Product
+        Owner / Manager roles in fintech, payments or SaaS, remote or with
+        relocation.
       </p>
     </motion.section>
   );
