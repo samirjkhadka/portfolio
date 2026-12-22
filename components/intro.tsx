@@ -1,8 +1,8 @@
 "use client";
 import { useActiveSectionContext } from "@/context/active-section-context";
 import { useSectionInView } from "@/lib/hooks";
+import { profileLinks } from "@/lib/data";
 import { motion } from "framer-motion";
-import Image from "next/image";
 import Link from "next/link";
 import { BsArrowRight, BsGithub, BsLinkedin } from "react-icons/bs";
 import { HiDownload } from "react-icons/hi";
@@ -27,15 +27,13 @@ const Intro = () => {
               duration: 0.2,
             }}
           >
-            <Image
-              src="/rmtdev.png"
-              alt="profile"
-              width={192}
-              height={192}
-              quality="95"
-              priority={true}
-              className="h-24 w-24 rounded-full object-cover border-[0.35rem] border-white shadow-xl"
-            />
+            {/* TODO: add your photo as public/profile.jpg and swap this for <Image src="/profile.jpg" ... /> */}
+            <div
+              aria-label="Samir J Khadka"
+              className="h-24 w-24 rounded-full border-[0.35rem] border-white shadow-xl bg-gray-900 text-white flex items-center justify-center text-3xl font-bold"
+            >
+              SK
+            </div>
           </motion.div>
 
           <motion.span
@@ -59,37 +57,34 @@ const Intro = () => {
         initial={{ opacity: 0, y: 100 }}
         animate={{ opacity: 1, y: 0 }}
       >
-        <span className="font-bold">Namaste, I&apos;m Samir J Khadka.</span>{" "}
+        <span className="font-bold">Namaste, I&apos;m Samir J Khadka.</span>
         <br />
         <span className="font-bold text-xl">
-          Product Leader & Builder | Principal Project Manager | UI/UX Designer{" "}
-          <br />
-          Fintech | Travel Tech
-          <br />
+          ICT Project Manager &amp; Product Owner · Fintech &amp; Digital Payments
         </span>
+        <br />
         <span className="text-xl">
-          Former Principal Project Manager at a regulated Payment Service
-          Provider in Nepal, where I led the end to end development of mobile
-          wallets, payment gateways, and APIs that drove financial inclusion
-          across urban and rural communities.
+          5+ years delivering regulated payment products in Nepal: mobile
+          wallets, QR payments and agent banking, leading cross-functional teams
+          of 30+ from roadmap to compliant launch.
         </span>
         <br />
-        <span className=" text-xl">
-          Currently bootstrapping{" "}
+        <span className="text-xl">
+          Currently founder &amp; product owner of{" "}
           <strong>
-            <a href="https://www.nepalihomestaybooking.com" target="_blank">Nepali Homestays</a>
-          </strong>{" "}
-          - the marketplace connecting travelers with authentic local hosts -
-          while shipping AI-powered travel tools and mobile experiences.
+            <a href="https://www.nepalihomestaybooking.com" target="_blank" rel="noopener noreferrer">
+              Nepali Homestays
+            </a>
+          </strong>
+          .
         </span>
         <br />
         <span className="font-bold text-xl">
-          {" "}
-          Based in Kathmandu | Full-stack capable | AI-native PM{" "}
+          Based in Kathmandu · Open to remote roles &amp; relocation
         </span>
       </motion.p>
       <motion.div
-        className="flex items-center justify-center gap-2 px-4 text-lg font-medium sm:flex-row"
+        className="flex flex-wrap items-center justify-center gap-2 px-4 text-lg font-medium sm:flex-row"
         initial={{ opacity: 0, y: 100 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{
@@ -107,19 +102,28 @@ const Intro = () => {
           <BsArrowRight /> Let&apos;s Connect
         </Link>
         <a
-          href=""
+          href={profileLinks.cvProductOwner}
+          download
           className="group bg-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:hover:bg-white/20"
         >
           Download CV <HiDownload className="opacity-60" />
         </a>
+        {profileLinks.linkedin && (
+          <a
+            href={profileLinks.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            className=" bg-white p-4 text-gray-700 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 hover:bg-gray-50 active:scale-105 transition text-[1.35rem] cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
+          >
+            <BsLinkedin />
+          </a>
+        )}
         <a
-          href=""
-          className=" bg-white p-4 text-gray-700 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 hover:bg-gray-50 active:scale-105 transition text-[1.35rem] cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
-        >
-          <BsLinkedin />
-        </a>
-        <a
-          href=""
+          href={profileLinks.github}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
           className="bg-white p-4 text-gray-700 flex items-center gap-2 rounded-full text-[1.35rem] outline-none focus:scale-110 hover:scale-110 hover:bg-gray-50 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
         >
           <BsGithub />
